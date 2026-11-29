@@ -177,3 +177,5 @@ Levantine Arabic | shami | levantine | syrian arabic | lebanese arabic | palesti
 Moroccan Arabic | darija | moroccan | maghrebi arabic | moroccan darija | darrija
 Nigerian Pidgin | pidgin | naija pidgin | pidgin english | broken english | nigerian pidgin english | pidgin language
 Gascon | gascon language | gascogne | gascoun | gasqon
+--- 2
+Odia | orissi | oriya

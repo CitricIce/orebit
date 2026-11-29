@@ -57,3 +57,6 @@ puri
 thali
 dal makhani
 matar paneer
+chilla => Chilla
+chila => Chilla
+kadabu
