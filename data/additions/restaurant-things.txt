@@ -51,3 +51,17 @@ Mise en Place | prep area | prep list
 Hood | extractor hood | exhaust hood | vent hood
 Sneeze Guard | glass shield | plexiglass
 Linen Napkin | table napkin | napkin fold
+--- 2
+Napkin | tissue | tissues
+Potatoes | wedges
+--- 3
+Chandelier
+Curtains | curtain
+Trash can | bin | garbage can | trash bin
+Lobster
+Brownie | brownies
+--- 4
+Ceiling fan | fan
+Chocolate fountain
+Spork
+Truffle oil

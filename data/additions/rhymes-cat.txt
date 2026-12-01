@@ -110,3 +110,14 @@ Whitehat | white hat
 Blackhat | black hat
 Concat
 --- 5
+--- 2
+Bureaucrat | beaurcrat
+--- 3
+Laundromat
+--- 4
+Plat
+Phat
+--- 5
+Blat
+Microhabitat
+Homeostat
