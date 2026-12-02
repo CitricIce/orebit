@@ -1,0 +1,7 @@
+--- 2
+Information Desk | reception | receptionist
+Gate Agent | agent
+Immigration | border
+Restaurants | cafeteria | canteen
+--- 4
+Showers | shower | shower room | showeroom
