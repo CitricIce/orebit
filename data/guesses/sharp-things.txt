@@ -29,3 +29,6 @@ icicle
 syringe
 pencil
 fish hook
+dao
+blender
+epipen
