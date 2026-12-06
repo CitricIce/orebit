@@ -373,3 +373,16 @@ Scale models
 --- 4
 Pathfinder
 
+--- 2
+Weightlifting | lifting
+Plane spotting | planes | planespotting
+--- 3
+Playing violin | violin
+Playing drums | drums | drumming
+Dog walking | dogs | walking the dog | walking dogs
+Cloud watching | clouds | cloudwatching
+--- 4
+Playing cello | cello
+Playing the recorder | recorder
+--- 5
+Playing piccolo | piccolo
