@@ -290,3 +290,15 @@ Masked weaver | village weaver | cape weaver | yellow weaver | baya weaver
 Southern red bishop | red bishop | bishop | bishop bird
 Sunbird | malachite sunbird | scarlet-chested sunbird
 Camel | camel
+--- 2
+Giraffe | girrafee
+Leopard | panther | black panther
+Fish eagle | eagle
+Dung beetle | beetle
+African grey parrot | parrot
+--- 3
+Monkey | monkeys
+Snake | snakes
+Nile monitor | lizard | monitor lizard
+--- 4
+Giant African snail | snail | african snail
