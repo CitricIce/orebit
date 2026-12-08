@@ -362,3 +362,6 @@ Anchorite cell | anchorhold
 Hobbit
 Burrow | burrows | den | warren
 Nest
+--- 2
+Dormitory | student accommodation | student accomodation
+Motorhome | van

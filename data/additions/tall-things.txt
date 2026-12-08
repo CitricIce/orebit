@@ -1,0 +1,8 @@
+--- 2
+Basketball player | nba player
+Building | apartments | apartment | apaprtment
+--- 3
+Rocket | rockets
+--- 4
+Peter Crouch | crouch
+Victor Wembanyama | wembanyama | wemby
