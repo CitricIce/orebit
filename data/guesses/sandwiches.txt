@@ -1,0 +1,16 @@
+cheese
+bolle med ost
+ham
+grilled ham
+beef
+vegetarian
+vegan
+italian
+salami sandwich => Salami sandwich
+salami
+nutella sandwich => Nutella sandwich
+nutella
+bagel sandwich => Bagel sandwich
+bagel
+mackerel sandwich => Mackerel sandwich
+mackarel

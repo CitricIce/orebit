@@ -1,0 +1,12 @@
+--- 2
+Cheese sandwich | cheese | bolle med ost
+Ham sandwich | ham | grilled ham
+Roast Beef Sandwich | beef
+Veggie Sandwich | vegetarian | vegan | vegetarian sandwich
+Italian Sub | italian
+--- 3
+Salami sandwich | salami
+Nutella sandwich | nutella
+Bagel sandwich | bagel
+--- 4
+Mackerel sandwich | mackerel | mackarel
