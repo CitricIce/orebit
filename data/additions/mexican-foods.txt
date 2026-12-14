@@ -144,3 +144,6 @@ Chili | chile con carne
 --- 4
 Tlayuda | clayuda | clayudas
 Flour Tortilla | wheat tortilla | tortilla de harina | tortillas de harina
+--- 2
+Chili | concarne | con carne
+Frijoles Charros | bean stew
