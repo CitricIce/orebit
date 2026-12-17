@@ -29,3 +29,6 @@ notebook
 flower
 clam
 scissors
+hood
+car
+container
