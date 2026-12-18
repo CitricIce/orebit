@@ -37,3 +37,6 @@ emu
 cuckoo
 nightengale
 sea gull
+pidgion
+pidgon
+pidigon

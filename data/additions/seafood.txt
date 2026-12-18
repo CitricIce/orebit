@@ -228,3 +228,11 @@ Nori | kelp seaweed
 Tuskfish | red emperor | emperor fish
 Tarako | mentaiko
 
+--- 2
+Sole | tongue fish | tonguefish
+--- 3
+Seaweed | tang | kelp
+--- 4
+Gambas al pil pil | pil pil | gambas pil pil
+--- 5
+Whale meat | whale | wale
