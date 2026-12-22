@@ -79,22 +79,20 @@ test("short words need to be exact", () => {
   assert.equal(find(""), null);
 });
 
-test("the calendar never repeats a category", () => {
-  const seen = new Set<string>();
+test("every day has five different categories", () => {
   for (const day of calendar.days) {
     assert.equal(day.length, ROUNDS_PER_DAY);
-    for (const id of day) {
-      assert.ok(!seen.has(id), `${id} appears twice`);
-      seen.add(id);
-    }
+    assert.equal(new Set(day).size, ROUNDS_PER_DAY, `a category appears twice on one day: ${day}`);
   }
 });
 
-test("each day has at most one medium category and no question repeats", async () => {
+test("each day has at most one medium category and no question repeats too soon", async () => {
   const titles = new Map(catalog.categories.map((c) => [c.id, normalize(c.title)]));
   const { default: schedule } = await import("../../data/schedule.json");
   const allowed = new Set<string>((schedule as { extra_medium_ok?: string[] }).extra_medium_ok ?? []);
-  const seen = new Set<string>();
+  // A question may come back only after this many days.
+  const gap = (schedule as { reuse_after_days?: number }).reuse_after_days ?? Infinity;
+  const seen = new Map<string, number>();
   for (const [i, day] of calendar.days.entries()) {
     const date = new Date(Date.parse(calendar.start) + i * 86_400_000).toISOString().slice(0, 10);
     const medium = day.filter((id) => levels.medium.includes(id));
@@ -103,8 +101,9 @@ test("each day has at most one medium category and no question repeats", async (
       assert.ok(levels.easy.includes(id) || levels.medium.includes(id), `${id} has no level`);
       const title = titles.get(id);
       assert.ok(title, `${id} is missing from the catalog`);
-      assert.ok(!seen.has(title), `${id} repeats an earlier question`);
-      seen.add(title);
+      const last = seen.get(title);
+      assert.ok(last === undefined || i - last >= gap, `${id} repeats a question from ${i - (last ?? 0)} days earlier`);
+      seen.set(title, i);
     }
   }
 });

@@ -1,0 +1,2150 @@
+[
+{
+"name": "Turkey",
+"aliases": [
+"Republic of Turkey",
+"Republic of Türkiye"
+],
+"links": 434
+},
+{
+"name": "France",
+"aliases": [
+"French Republic"
+],
+"links": 428
+},
+{
+"name": "United States",
+"aliases": [
+"'Murica",
+"Merica",
+"Murica",
+"the States",
+"the U.S.",
+"the U.S. of A",
+"the U.S. of America",
+"the U.S.A.",
+"the United States",
+"the United States of America",
+"the US",
+"the US of A",
+"the US of America",
+"the USA",
+"U. S.",
+"U. S. A.",
+"U.S. of America",
+"United States of America",
+"US of A",
+"US of America"
+],
+"links": 427
+},
+{
+"name": "Russia",
+"aliases": [
+"Russian Federation"
+],
+"links": 421
+},
+{
+"name": "Japan",
+"aliases": [
+"Iapan",
+"Iapon",
+"Land of Rising Sun",
+"Land of the Rising Sun",
+"Nihon-koku",
+"Nippon-koku",
+"State of Japan"
+],
+"links": 419
+},
+{
+"name": "Italy",
+"aliases": [
+"Italian Republic",
+"Republic of Italy"
+],
+"links": 408
+},
+{
+"name": "Germany",
+"aliases": [
+"BRD",
+"DE",
+"DEU",
+"Federal Republic of Germany",
+"FRG"
+],
+"links": 404
+},
+{
+"name": "India",
+"aliases": [
+"Al Hind",
+"Bharat Ganarajya",
+"Bharata",
+"Bharatvarsh",
+"Hindoostan",
+"Hindustan",
+"Indostan",
+"Republic of India",
+"Tenjiku",
+"Tianzhu"
+],
+"links": 404
+},
+{
+"name": "Finland",
+"aliases": [
+"fi",
+"Finnia",
+"Land of Thousand Lakes",
+"Republic of Finland",
+"Republiken Finland",
+"Suomen tasavalta"
+],
+"links": 402
+},
+{
+"name": "Mexico",
+"aliases": [
+"Mexican Republic",
+"Mexican United States",
+"mx",
+"MXN",
+"United Mexican States",
+"United States of Mexico",
+"US of M"
+],
+"links": 402
+},
+{
+"name": "People's Republic of China",
+"aliases": [
+"China",
+"China PR",
+"cn",
+"Communist China",
+"P.R.C.",
+"PR China",
+"Red China",
+"the People's Republic of China",
+"The PRC"
+],
+"links": 402
+},
+{
+"name": "Australia",
+"aliases": [
+"'Straya",
+"Aussieland",
+"Commonwealth of Australia",
+"Down Under",
+"New Holland",
+"New Hollandia",
+"Nova Hollandia",
+"Oz",
+"Stralia",
+"Straya",
+"Stria",
+"The Commonwealth of Australia"
+],
+"links": 401
+},
+{
+"name": "Canada",
+"aliases": [
+"CA",
+"CAN"
+],
+"links": 398
+},
+{
+"name": "United Kingdom",
+"aliases": [
+"G B",
+"Great Britain",
+"Great Britain and Northern Ireland",
+"the UK",
+"the United Kingdom",
+"U K"
+],
+"links": 397
+},
+{
+"name": "Spain",
+"aliases": [
+"Kingdom of Spain"
+],
+"links": 396
+},
+{
+"name": "Norway",
+"aliases": [
+"Kingdom of Norway"
+],
+"links": 394
+},
+{
+"name": "Egypt",
+"aliases": [
+"Arab Rep. Egypt",
+"Arab Republic of Egypt",
+"Misr",
+"Rep. Egypt",
+"Republic of Egypt"
+],
+"links": 393
+},
+{
+"name": "Poland",
+"aliases": [
+"Republic of Poland"
+],
+"links": 391
+},
+{
+"name": "Ukraine",
+"aliases": [
+"Ukr.",
+"Ukrainia",
+"Ukraïna"
+],
+"links": 389
+},
+{
+"name": "Albania",
+"aliases": [
+"People's Republic of Albania",
+"People's Socialist Republic of Albania",
+"Republic of Albania",
+"Republika Popullore e Shqiperise",
+"Republika Popullore Socialiste e Shqiperise",
+"Shqipërisë"
+],
+"links": 388
+},
+{
+"name": "Brazil",
+"aliases": [
+"Federative Republic of Brazil"
+],
+"links": 387
+},
+{
+"name": "Switzerland",
+"aliases": [
+"Confoederatio Helvetica",
+"Swiss",
+"Swiss Confederation"
+],
+"links": 386
+},
+{
+"name": "Belgium",
+"aliases": [
+"Kingdom of Belgium"
+],
+"links": 385
+},
+{
+"name": "Chile",
+"aliases": [
+"CHI",
+"Republic of Chile"
+],
+"links": 384
+},
+{
+"name": "Israel",
+"aliases": [
+"il",
+"State of Israel",
+"Yisrael"
+],
+"links": 380
+},
+{
+"name": "Iran",
+"aliases": [
+"ir",
+"IRI",
+"Islamic Rep. Iran",
+"Islamic Republic of Iran"
+],
+"links": 378
+},
+{
+"name": "Greece",
+"aliases": [
+"el",
+"gr",
+"Greek Republic",
+"Hellas, Greece",
+"Hellenic Republic"
+],
+"links": 377
+},
+{
+"name": "Netherlands",
+"aliases": [
+"de Nederlanden",
+"Nederlanden",
+"the Netherlands"
+],
+"links": 375
+},
+{
+"name": "Algeria",
+"aliases": [
+"Djazaïr",
+"Dzayer",
+"People's Democratic Republic of Algeria"
+],
+"links": 374
+},
+{
+"name": "Argentina",
+"aliases": [
+"Argentine Republic",
+"Republic of Argentina",
+"Republica Argentina"
+],
+"links": 372
+},
+{
+"name": "Austria",
+"aliases": [
+"Republic of Austria"
+],
+"links": 372
+},
+{
+"name": "Portugal",
+"aliases": [
+"POR",
+"Portuguese Republic"
+],
+"links": 372
+},
+{
+"name": "Vietnam",
+"aliases": [
+"Socialist Republic of Viet Nam",
+"SRV",
+"VIE",
+"VNM"
+],
+"links": 371
+},
+{
+"name": "Denmark",
+"aliases": [
+"Danemark",
+"Dania",
+"Danmark",
+"Denmark proper",
+"dk",
+"metropolitan Denmark",
+"TAN"
+],
+"links": 369
+},
+{
+"name": "Sweden",
+"aliases": [
+"Kingdom of Sweden",
+"se",
+"Swedish Kingdom"
+],
+"links": 369
+},
+{
+"name": "South Africa",
+"aliases": [
+"R.S.A.",
+"Republic of South Africa",
+"RSA",
+"SA",
+"zaf"
+],
+"links": 368
+},
+{
+"name": "Colombia",
+"aliases": [
+"Colombiá",
+"Republic of Colombia",
+"The Republic of Colombia"
+],
+"links": 367
+},
+{
+"name": "Indonesia",
+"aliases": [
+"id",
+"Republic of Indonesia"
+],
+"links": 366
+},
+{
+"name": "Afghanistan",
+"aliases": [
+"Affghanistan",
+"Affghanisthan",
+"Affghaunistan",
+"Afghania",
+"Afghanisthan",
+"Afghaunistan",
+"Afghaunistaun"
+],
+"links": 364
+},
+{
+"name": "Azerbaijan",
+"aliases": [
+"Republic of Azerbaijan"
+],
+"links": 364
+},
+{
+"name": "Bulgaria",
+"aliases": [
+"Bulgarian Republic",
+"Republic of Bulgaria"
+],
+"links": 361
+},
+{
+"name": "Belarus",
+"aliases": [
+"Belorussia",
+"Bielaruś",
+"Bielorussia",
+"by",
+"Byeloruss",
+"Byelorussia",
+"Republic of Belarus",
+"Respublika Belarus'",
+"Respublika Bielaruś",
+"White Russia",
+"White Ruthenia"
+],
+"links": 360
+},
+{
+"name": "Croatia",
+"aliases": [
+"Republic of Croatia",
+"RH"
+],
+"links": 358
+},
+{
+"name": "Hungary",
+"aliases": [],
+"links": 358
+},
+{
+"name": "Pakistan",
+"aliases": [
+"Hồi Quốc",
+"Islamic Republic of Pakistan",
+"pk",
+"Republic of Pakistan",
+"Tây Hồi"
+],
+"links": 358
+},
+{
+"name": "Armenia",
+"aliases": [
+"Hayastani Hanrapetut’yun",
+"Republic of Armenia"
+],
+"links": 357
+},
+{
+"name": "Iceland",
+"aliases": [
+"Icelandic republic",
+"Isl.",
+"Republic of Iceland",
+"Ysland"
+],
+"links": 356
+},
+{
+"name": "South Korea",
+"aliases": [
+"Choson",
+"Daehan Minguk",
+"Daehanminguk",
+"Hanguk",
+"Korea",
+"Korea Republic",
+"Rep. Korea",
+"Republic of Korea",
+"S. Korea",
+"Silla"
+],
+"links": 356
+},
+{
+"name": "Thailand",
+"aliases": [
+"Kingdom of Siam",
+"Kingdom of Thailand",
+"Prathet Thai",
+"Ratcha-anachak Thai",
+"th",
+"Thai",
+"The Kingdom of Siam",
+"The Kingdom of Thailand"
+],
+"links": 356
+},
+{
+"name": "Czech Republic",
+"aliases": [
+"Czechia",
+"the Czech Republic"
+],
+"links": 355
+},
+{
+"name": "New Zealand",
+"aliases": [
+"Aotearoa New Zealand",
+"Dominion of New Zealand",
+"NZ",
+"NZL"
+],
+"links": 354
+},
+{
+"name": "Estonia",
+"aliases": [
+"ee",
+"Eesti Vabariik",
+"Estland",
+"Republic of Estonia"
+],
+"links": 353
+},
+{
+"name": "Lithuania",
+"aliases": [
+"Republic of Lithuania"
+],
+"links": 352
+},
+{
+"name": "Saudi Arabia",
+"aliases": [
+"Kingdom of Saudi Arabia",
+"Saudi"
+],
+"links": 351
+},
+{
+"name": "Serbia",
+"aliases": [
+"Republic of Serbia",
+"RS"
+],
+"links": 351
+},
+{
+"name": "Georgia",
+"aliases": [
+"Republic of Georgia",
+"Sakartvelo"
+],
+"links": 350
+},
+{
+"name": "Iraq",
+"aliases": [
+"iq",
+"Republic of Iraq"
+],
+"links": 350
+},
+{
+"name": "Kazakhstan",
+"aliases": [
+"kz",
+"Republic of Kazakhstan",
+"Republic of Qazaqstan"
+],
+"links": 350
+},
+{
+"name": "Nigeria",
+"aliases": [
+"Federal Republic of Nigeria",
+"Naija"
+],
+"links": 350
+},
+{
+"name": "Bangladesh",
+"aliases": [
+"Bangla Desh",
+"bd",
+"Country of Bengal",
+"Land of Bengal",
+"People's Republic of Bangladesh"
+],
+"links": 349
+},
+{
+"name": "Ethiopia",
+"aliases": [
+"et",
+"Federal Democratic Republic of Ethiopia"
+],
+"links": 349
+},
+{
+"name": "Romania",
+"aliases": [
+"Roumania",
+"Rumania"
+],
+"links": 348
+},
+{
+"name": "Venezuela",
+"aliases": [
+"Bolivarian Republic of Venezuela",
+"BR Venezuela",
+"Republic of Venezuela"
+],
+"links": 347
+},
+{
+"name": "Vatican City",
+"aliases": [
+"Città del Vaticano",
+"Holy See",
+"Papal State",
+"State of Vatican City",
+"Stato della Città del Vaticano",
+"Status Civitatis Vaticanae",
+"The Vatican",
+"Vatican",
+"Vatican City State"
+],
+"links": 345
+},
+{
+"name": "Republic of Ireland",
+"aliases": [
+"Irish Republic",
+"Southern Ireland"
+],
+"links": 344
+},
+{
+"name": "Malaysia",
+"aliases": [
+"Federation of Malaysia",
+"Malaysia Federation"
+],
+"links": 343
+},
+{
+"name": "Bosnia and Herzegovina",
+"aliases": [
+"B&H",
+"ba",
+"Bosnia & Herzegovina",
+"Bosnia and Hercegovina",
+"Bosnia-Herzegovina"
+],
+"links": 342
+},
+{
+"name": "Slovakia",
+"aliases": [
+"SK",
+"Slovak Republic",
+"SVK"
+],
+"links": 340
+},
+{
+"name": "Kenya",
+"aliases": [
+"ke",
+"Republic of Kenya"
+],
+"links": 338
+},
+{
+"name": "Syria",
+"aliases": [
+"Syrian Arab Republic",
+"Sūriyā"
+],
+"links": 338
+},
+{
+"name": "Democratic Republic of the Congo",
+"aliases": [
+"cd",
+"COD",
+"Congo",
+"D.R.C.",
+"Dem. Rep. Congo",
+"Dem. Republic of Congo",
+"Dem. Republic of the Congo",
+"Democratic Republic of Congo",
+"DR Congo",
+"DRC"
+],
+"links": 335
+},
+{
+"name": "Latvia",
+"aliases": [
+"Latveja",
+"Latvejas Republika",
+"Latvian Republic",
+"Latvija",
+"Latvijas Republika",
+"Leţmо̄",
+"Leţmо̄ Vabāmо̄",
+"lv",
+"Republic of Latvia"
+],
+"links": 335
+},
+{
+"name": "Morocco",
+"aliases": [
+"al-Maġrib",
+"Kingdom of Morocco",
+"Lmaġrib",
+"Maroc",
+"Marocco"
+],
+"links": 335
+},
+{
+"name": "Philippines",
+"aliases": [
+"Philippine Islands",
+"Republic of the Philippines",
+"RP",
+"The Philippines"
+],
+"links": 335
+},
+{
+"name": "Sudan",
+"aliases": [
+"al-Sudan",
+"as-Sudan",
+"as-Sūdān",
+"North Sudan",
+"Republic of Sudan",
+"Republic of the Sudan",
+"sd",
+"Soudan",
+"SUD",
+"the Sudan"
+],
+"links": 335
+},
+{
+"name": "Libya",
+"aliases": [
+"LBA",
+"ly",
+"State of Libya"
+],
+"links": 334
+},
+{
+"name": "Luxembourg",
+"aliases": [
+"Grand Duchy of Luxembourg"
+],
+"links": 334
+},
+{
+"name": "Andorra",
+"aliases": [
+"Principality of Andorra",
+"Principality of the Valleys of Andorra"
+],
+"links": 333
+},
+{
+"name": "Cambodia",
+"aliases": [
+"Camboya",
+"Campuchia",
+"Kambodzha",
+"Kamboja",
+"Kampuchea",
+"kh",
+"Kingdom of Cambodia"
+],
+"links": 333
+},
+{
+"name": "Peru",
+"aliases": [
+"pe",
+"per",
+"Republic of Peru",
+"Republica del Peru"
+],
+"links": 333
+},
+{
+"name": "Singapore",
+"aliases": [
+"Garden City",
+"Lion City",
+"Republic of Singapore",
+"S'pore",
+"sg",
+"Singapore City"
+],
+"links": 333
+},
+{
+"name": "Slovenia",
+"aliases": [
+"Republic of Slovenia",
+"si",
+"slo",
+"Slovenija",
+"svn"
+],
+"links": 331
+},
+{
+"name": "Lebanon",
+"aliases": [
+"lb",
+"Lebanese Republic",
+"Lubnan",
+"Republic of Lebanon",
+"State of Lebanon"
+],
+"links": 330
+},
+{
+"name": "Moldova",
+"aliases": [
+"Republic of Moldova"
+],
+"links": 330
+},
+{
+"name": "Tunisia",
+"aliases": [
+"Republic of Tunisia",
+"tn",
+"Tunisian Republic"
+],
+"links": 329
+},
+{
+"name": "Cyprus",
+"aliases": [
+"Greek Administration of Southern Cyprus",
+"Greek Cypriot State",
+"Republic of Cyprus"
+],
+"links": 327
+},
+{
+"name": "Malta",
+"aliases": [
+"Republic of Malta"
+],
+"links": 327
+},
+{
+"name": "North Macedonia",
+"aliases": [
+"Former Yugoslav Republic of Macedonia",
+"FYR Macedonia",
+"Macedonia",
+"Makedonia",
+"MK",
+"MKD",
+"NM",
+"Republic of Macedonia",
+"Republic of North Macedonia"
+],
+"links": 327
+},
+{
+"name": "Angola",
+"aliases": [
+"ao",
+"Ngola",
+"Republic of Angola"
+],
+"links": 326
+},
+{
+"name": "Ghana",
+"aliases": [],
+"links": 326
+},
+{
+"name": "Somalia",
+"aliases": [
+"Federal Republic of Somalia"
+],
+"links": 326
+},
+{
+"name": "Nepal",
+"aliases": [
+"Bal-bo",
+"Bal-po'i yul",
+"Bal-yul",
+"Balbo",
+"Balpo",
+"Balpo-yul",
+"Federal Democratic Republic of Nepal",
+"Naipala",
+"Naipál",
+"Naipála",
+"Ne-pel",
+"Necbal",
+"Nehpal",
+"Nei-pal",
+"Nekbal",
+"Nekpal",
+"Nepall",
+"Nepaul",
+"Nepál",
+"Nercerri",
+"Ni-po-lo",
+"Ni-po-louo",
+"Niepal",
+"Nipal",
+"Népaal",
+"Népál",
+"Pa-eul-pou",
+"Pa-le-pou",
+"Pa-lo-pou",
+"Pai-pou",
+"Palpa",
+"Palpou",
+"Paï-pou"
+],
+"links": 325
+},
+{
+"name": "Uruguay",
+"aliases": [
+"Eastern Republic of Uruguay",
+"Oriental Republic of Uruguay",
+"URU",
+"uy"
+],
+"links": 325
+},
+{
+"name": "Mongolia",
+"aliases": [
+"Mongol State",
+"State of Mongolia"
+],
+"links": 323
+},
+{
+"name": "Kyrgyzstan",
+"aliases": [
+"kg",
+"Kyrgyz Republic"
+],
+"links": 322
+},
+{
+"name": "Montenegro",
+"aliases": [
+"Cernogoria",
+"Republic of Montenegro"
+],
+"links": 322
+},
+{
+"name": "Madagascar",
+"aliases": [
+"Malagascar",
+"Malagaskar",
+"mg",
+"Republic of Madagascar"
+],
+"links": 321
+},
+{
+"name": "Monaco",
+"aliases": [
+"Fort-Hercule",
+"mc",
+"Mùnegu",
+"Principality and Diocese of Monaco",
+"Principality of Monaco",
+"Principato di Monaco",
+"Principatu de Mu̍negu",
+"Principauté de Monaco",
+"Prinçipatu de Mùnegu"
+],
+"links": 321
+},
+{
+"name": "Tanzania",
+"aliases": [
+"Tanzania, United Republic of",
+"tz",
+"tza",
+"United Republic of Tanganyika and Zanzibar",
+"United Republic of Tanzania"
+],
+"links": 321
+},
+{
+"name": "Zimbabwe",
+"aliases": [
+"Republic of Zimbabwe",
+"Rhodesia",
+"Southern Rhodesia",
+"Zimbabwe Rhodesia"
+],
+"links": 320
+},
+{
+"name": "Chad",
+"aliases": [
+"CHA",
+"GUM",
+"Republic of Chad",
+"td"
+],
+"links": 319
+},
+{
+"name": "United Arab Emirates",
+"aliases": [
+"ae",
+"Emirates",
+"the Emirates",
+"the U.A.E.",
+"the UAE",
+"the United Arab Emirates",
+"U.A.E."
+],
+"links": 319
+},
+{
+"name": "Yemen",
+"aliases": [
+"Rep. Yemen",
+"Republic of Yemen",
+"ye"
+],
+"links": 319
+},
+{
+"name": "Laos",
+"aliases": [
+"la",
+"Lao PDR",
+"Lao People's Democratic Republic"
+],
+"links": 318
+},
+{
+"name": "Myanmar",
+"aliases": [
+"Birmania",
+"MM",
+"MMR",
+"Republic of the Union of Myanmar",
+"Union of Burma"
+],
+"links": 318
+},
+{
+"name": "Namibia",
+"aliases": [
+"na",
+"Republic of Namibia"
+],
+"links": 318
+},
+{
+"name": "Ecuador",
+"aliases": [
+"Republic of Ecuador",
+"Republic of Equator",
+"Republic of the Equator",
+"The Ecuadorian State"
+],
+"links": 317
+},
+{
+"name": "Taiwan",
+"aliases": [
+"China, Republic of",
+"Chinese Republic",
+"Chinese Taipei",
+"Chunghwa Minkuo",
+"Chunghwa Minkwo",
+"Free China",
+"Nationalist China",
+"Republic of China",
+"ROC",
+"Taiwan ROC",
+"The ROC",
+"TW",
+"TWN"
+],
+"links": 317
+},
+{
+"name": "Jordan",
+"aliases": [
+"Giordania",
+"Hashemite Kingdom of Jordan",
+"HKJ",
+"ISO 3166-1:JO",
+"Kingdom of Jordan",
+"State of Jordan",
+"Yarden"
+],
+"links": 316
+},
+{
+"name": "Botswana",
+"aliases": [
+"bw",
+"Lefatshe la Botswana",
+"Republic of Botswana"
+],
+"links": 315
+},
+{
+"name": "Liechtenstein",
+"aliases": [
+"FL",
+"li",
+"Principality of Liechtenstein"
+],
+"links": 315
+},
+{
+"name": "Bolivia",
+"aliases": [
+"Plurinational State of Bolivia",
+"Republic of Bolivia"
+],
+"links": 314
+},
+{
+"name": "Cameroon",
+"aliases": [
+"Republic of Cameroon"
+],
+"links": 314
+},
+{
+"name": "Ivory Coast",
+"aliases": [
+"ci",
+"Cote d'Ivoire",
+"Cote d'lvoire",
+"Cote Ivoire",
+"Cote-d'Ivoire",
+"Côte-d'Ivoire",
+"Republic of Cote d'Ivoire",
+"Republic of Côte d'Ivoire",
+"Republic of Ivory Coast",
+"Republic of the Ivory Coast",
+"The Ivory Coast"
+],
+"links": 314
+},
+{
+"name": "North Korea",
+"aliases": [
+"Democratic People's Republic of Korea",
+"DPR Korea",
+"DPRK",
+"kp",
+"N. Korea"
+],
+"links": 314
+},
+{
+"name": "San Marino",
+"aliases": [
+"Most Serene Republic of San Marino",
+"sm"
+],
+"links": 313
+},
+{
+"name": "Cuba",
+"aliases": [
+"cu",
+"Republic of Cuba"
+],
+"links": 312
+},
+{
+"name": "Mali",
+"aliases": [
+"ml",
+"Republic of Mali"
+],
+"links": 312
+},
+{
+"name": "Paraguay",
+"aliases": [
+"Heart of South America",
+"Republic of Paraguay"
+],
+"links": 312
+},
+{
+"name": "Uganda",
+"aliases": [
+"Ouganda",
+"Pearl of Africa",
+"Republic of Uganda",
+"The Republic of Uganda",
+"ug",
+"Ugandah"
+],
+"links": 312
+},
+{
+"name": "Sri Lanka",
+"aliases": [
+"ce",
+"Ceylan",
+"Democratic Socialist Republic of Sri Lanka",
+"Lanka, Sri",
+"lk",
+"lke",
+"Serendib",
+"sri",
+"SRI",
+"Srilanka",
+"Taprobane"
+],
+"links": 311
+},
+{
+"name": "Uzbekistan",
+"aliases": [
+"Republic of Uzbekistan"
+],
+"links": 310
+},
+{
+"name": "Burkina Faso",
+"aliases": [
+"bf",
+"Republic of Burkina Faso",
+"Republic of Upper Volta"
+],
+"links": 309
+},
+{
+"name": "Eritrea",
+"aliases": [
+"er",
+"Ertrā",
+"Iritriyā",
+"State of Eritrea"
+],
+"links": 309
+},
+{
+"name": "Senegal",
+"aliases": [
+"Republic of Senegal"
+],
+"links": 309
+},
+{
+"name": "Zambia",
+"aliases": [
+"Republic of Zambia",
+"Zed"
+],
+"links": 309
+},
+{
+"name": "Benin",
+"aliases": [
+"Republic of Benin"
+],
+"links": 308
+},
+{
+"name": "Tajikistan",
+"aliases": [
+"Republic of Tajikistan",
+"tj"
+],
+"links": 308
+},
+{
+"name": "Bahrain",
+"aliases": [
+"Bahrein Islands",
+"bh",
+"Dawlat al-Bahrain",
+"ISO 3166-1:BH",
+"Kingdom of Bahrain",
+"Mamlakat al-Baḥrayn"
+],
+"links": 307
+},
+{
+"name": "Mauritania",
+"aliases": [
+"Agawej",
+"Gannaar",
+"Gànnaar",
+"Islamic Republic of Mauritania",
+"Mauretania",
+"Moritani",
+"mr",
+"Muritanya",
+"Murutaane"
+],
+"links": 307
+},
+{
+"name": "Bhutan",
+"aliases": [
+"BHU",
+"Kingdom of Bhutan"
+],
+"links": 306
+},
+{
+"name": "Kuwait",
+"aliases": [
+"kw",
+"State of Kuwait"
+],
+"links": 306
+},
+{
+"name": "Burundi",
+"aliases": [
+"bi",
+"Gouvernement du Burundi",
+"Republic of Burundi",
+"Republika y'Uburundi"
+],
+"links": 304
+},
+{
+"name": "Mozambique",
+"aliases": [
+"Moçambique",
+"mz",
+"Republic of Mozambique",
+"República de Moçambique"
+],
+"links": 304
+},
+{
+"name": "Panama",
+"aliases": [
+"pa",
+"Republic of Panama"
+],
+"links": 304
+},
+{
+"name": "Rwanda",
+"aliases": [
+"Republic of Rwanda",
+"The Land of a Thousand Hills"
+],
+"links": 304
+},
+{
+"name": "Costa Rica",
+"aliases": [
+"cr",
+"Republic of Costa Rica"
+],
+"links": 303
+},
+{
+"name": "Central African Republic",
+"aliases": [
+"Central Africa",
+"cf"
+],
+"links": 302
+},
+{
+"name": "Guinea",
+"aliases": [
+"gn",
+"GUI",
+"Guinea-Conakry",
+"Republic of Guinea"
+],
+"links": 302
+},
+{
+"name": "Guinea-Bissau",
+"aliases": [
+"GBS",
+"gw",
+"Republic of Guinea-Bissau"
+],
+"links": 302
+},
+{
+"name": "Niger",
+"aliases": [
+"ne",
+"Republic Niger",
+"Republic of Niger",
+"Republic of the Niger",
+"The Niger"
+],
+"links": 302
+},
+{
+"name": "Togo",
+"aliases": [
+"tg",
+"Togolese Republic"
+],
+"links": 302
+},
+{
+"name": "Honduras",
+"aliases": [
+"hn",
+"HON",
+"Honduran Republic",
+"Republic of Honduras"
+],
+"links": 301
+},
+{
+"name": "The Gambia",
+"aliases": [
+"Gambia",
+"Islamic Republic of the Gambia",
+"Republic of the Gambia"
+],
+"links": 301
+},
+{
+"name": "Djibouti",
+"aliases": [
+"dj",
+"Gabuuti",
+"Jabuuti",
+"Jībūtī",
+"Republic of Djibouti"
+],
+"links": 300
+},
+{
+"name": "Republic of the Congo",
+"aliases": [
+"cg",
+"Congo",
+"Congo Republic",
+"Rep. Congo",
+"Republic of Congo",
+"Republique du Congo",
+"République du Congo"
+],
+"links": 300
+},
+{
+"name": "Turkmenistan",
+"aliases": [
+"tm",
+"Turkmenia"
+],
+"links": 299
+},
+{
+"name": "Brunei",
+"aliases": [
+"bn",
+"Nation of Brunei, the Abode of Peace",
+"Negara Brunei Darussalam"
+],
+"links": 298
+},
+{
+"name": "Malawi",
+"aliases": [
+"mw",
+"Republic of Malawi"
+],
+"links": 298
+},
+{
+"name": "Oman",
+"aliases": [
+"om",
+"omn",
+"Sultanate of Oman",
+"Uman"
+],
+"links": 298
+},
+{
+"name": "Gabon",
+"aliases": [
+"ga",
+"GAB",
+"Gabonese Republic",
+"Republique Gabonaise",
+"République Gabonaise"
+],
+"links": 296
+},
+{
+"name": "Cape Verde",
+"aliases": [
+"Cape Verde Islands",
+"Republic of Cabo Verde",
+"Republic of Cape Verde"
+],
+"links": 294
+},
+{
+"name": "Haiti",
+"aliases": [
+"Ayiti",
+"HAI",
+"Haitian Republic",
+"Hayti",
+"ht",
+"Republic of Haiti"
+],
+"links": 294
+},
+{
+"name": "Sierra Leone",
+"aliases": [
+"Republic of Sierra Leone",
+"sl",
+"SLE"
+],
+"links": 294
+},
+{
+"name": "Liberia",
+"aliases": [
+"Liber",
+"lr",
+"Republic of Liberia"
+],
+"links": 293
+},
+{
+"name": "Timor-Leste",
+"aliases": [
+"Democratic Republic of Timor-Leste",
+"East Timor"
+],
+"links": 293
+},
+{
+"name": "Qatar",
+"aliases": [
+"qa",
+"qat",
+"State of Qatar"
+],
+"links": 291
+},
+{
+"name": "Maldives",
+"aliases": [
+"MDV",
+"mv",
+"Republic of Maldives"
+],
+"links": 290
+},
+{
+"name": "El Salvador",
+"aliases": [
+"ESA",
+"Republic of El Salvador",
+"Salvador",
+"sv"
+],
+"links": 289
+},
+{
+"name": "Papua New Guinea",
+"aliases": [
+"Independent State of Papua New Guinea"
+],
+"links": 289
+},
+{
+"name": "Suriname",
+"aliases": [
+"Dutch Guiana",
+"Republic of Surinam",
+"Republic of Suriname",
+"sr",
+"Surinam",
+"Surrinam"
+],
+"links": 288
+},
+{
+"name": "Eswatini",
+"aliases": [
+"Kingdom of Swaziland",
+"sz",
+"Umbuso weSwatini"
+],
+"links": 287
+},
+{
+"name": "Guyana",
+"aliases": [
+"Co-operative Republic of Guyana",
+"gy",
+"Republic of Guyana"
+],
+"links": 287
+},
+{
+"name": "Equatorial Guinea",
+"aliases": [
+"GEQ",
+"gq",
+"Republic of Equatorial Guinea"
+],
+"links": 285
+},
+{
+"name": "Kosovo",
+"aliases": [
+"Republic of Kosovo",
+"RKS"
+],
+"links": 285
+},
+{
+"name": "Mauritius",
+"aliases": [
+"Maurice",
+"Moris",
+"MRI",
+"MU",
+"Republic of Mauritius"
+],
+"links": 285
+},
+{
+"name": "Comoros",
+"aliases": [
+"al-Ittiḥād al-Qumurī",
+"Juzur al-Qamar",
+"Juzur al-Qumur",
+"km",
+"Massiwa ya komori",
+"ouvoimoja wakomori",
+"the Comoros",
+"Udzima wa Komori",
+"Union des Comores",
+"Union of the Comoros"
+],
+"links": 284
+},
+{
+"name": "Nicaragua",
+"aliases": [
+"NCA",
+"ni",
+"NI",
+"NIC",
+"Republic of Nicaragua"
+],
+"links": 284
+},
+{
+"name": "Guatemala",
+"aliases": [
+"GT",
+"gt",
+"GTM",
+"Republic of Guatemala"
+],
+"links": 283
+},
+{
+"name": "Jamaica",
+"aliases": [
+"Commonwealth of Jamaica",
+"JA"
+],
+"links": 283
+},
+{
+"name": "Lesotho",
+"aliases": [
+"Kingdom of Lesotho",
+"ls",
+"The Mountain Kingdom"
+],
+"links": 283
+},
+{
+"name": "South Sudan",
+"aliases": [
+"Republic of South Sudan",
+"Southern Sudan",
+"ss"
+],
+"links": 283
+},
+{
+"name": "Belize",
+"aliases": [
+"bz"
+],
+"links": 282
+},
+{
+"name": "Dominican Republic",
+"aliases": [
+"Dominicana",
+"DomRep",
+"RD",
+"Republica Dominicana",
+"República Dominicana"
+],
+"links": 282
+},
+{
+"name": "Fiji",
+"aliases": [
+"Fijī",
+"Fijī Gaṇarājya",
+"fj",
+"Matanitu Tugalala o Viti",
+"Republic of Fiji",
+"Republic of the Fiji Islands",
+"Viti"
+],
+"links": 282
+},
+{
+"name": "The Bahamas",
+"aliases": [
+"Bahama Islands",
+"Bahamas",
+"Bahamas, The",
+"bs",
+"Commonwealth of the Bahamas",
+"Commonwealth of The Bahamas"
+],
+"links": 281
+},
+{
+"name": "Barbados",
+"aliases": [
+"BAR",
+"Barbadoes",
+"bb"
+],
+"links": 278
+},
+{
+"name": "Seychelles",
+"aliases": [
+"Republic of Seychelles",
+"sc",
+"SEY"
+],
+"links": 278
+},
+{
+"name": "São Tomé and Príncipe",
+"aliases": [
+"Democratic Republic of São Tomé and Príncipe",
+"Sao Tome & Principe",
+"Sao Tome and Principe",
+"st",
+"São Tomé og Príncipe"
+],
+"links": 275
+},
+{
+"name": "Dominica",
+"aliases": [
+"Commonwealth of Dominica",
+"dm",
+"DOM",
+"Island of Dominica",
+"The Commonwealth of Dominica",
+"Wai'tu kubuli"
+],
+"links": 268
+},
+{
+"name": "Antigua and Barbuda",
+"aliases": [
+"Antigua & Barbuda",
+"Antigua-Barbuda",
+"Antigua–Barbuda"
+],
+"links": 266
+},
+{
+"name": "Nauru",
+"aliases": [
+"Naoero",
+"Pleasant Island",
+"Republic of Naoero",
+"Republic of Nauru"
+],
+"links": 266
+},
+{
+"name": "Vanuatu",
+"aliases": [
+"Republic of Vanuatu",
+"van",
+"VAN",
+"vu",
+"vut"
+],
+"links": 266
+},
+{
+"name": "Samoa",
+"aliases": [
+"Independent State of Samoa",
+"SAM",
+"Western Samoa",
+"ws"
+],
+"links": 264
+},
+{
+"name": "Tonga",
+"aliases": [
+"Friendly Islands",
+"Kingdom of Tonga",
+"to",
+"Tonga Islands"
+],
+"links": 263
+},
+{
+"name": "Palau",
+"aliases": [
+"Belau",
+"Peeloo",
+"Pelew",
+"Pelew islands",
+"Pellew",
+"pw",
+"Republic of Belau",
+"Republic of Palau"
+],
+"links": 259
+},
+{
+"name": "Tuvalu",
+"aliases": [
+"Ellice Islands",
+"TUV",
+"tv"
+],
+"links": 255
+},
+{
+"name": "Grenada",
+"aliases": [
+"gd",
+"GRN"
+],
+"links": 253
+},
+{
+"name": "Kiribati",
+"aliases": [
+"ki",
+"Republic of Kiribati"
+],
+"links": 251
+},
+{
+"name": "Trinidad and Tobago",
+"aliases": [
+"Republic of Trinidad and Tobago",
+"Trinidad & Tobago",
+"tt"
+],
+"links": 251
+},
+{
+"name": "Solomon Islands",
+"aliases": [
+"sb",
+"SOL",
+"the Solomon Islands"
+],
+"links": 245
+},
+{
+"name": "Saint Kitts and Nevis",
+"aliases": [
+"Federation of Saint Christopher and Nevis",
+"Federation of Saint Kitts and Nevis",
+"Kitts & Nevis",
+"Kitts and Nevis",
+"Saint Christopher and Nevis",
+"St Kitts & Nevis",
+"St Kitts and Nevis",
+"St. Kitts & Nevis",
+"St. Kitts and Nevis"
+],
+"links": 239
+},
+{
+"name": "Marshall Islands",
+"aliases": [
+"mh",
+"Republic of the Marshall Islands"
+],
+"links": 238
+},
+{
+"name": "Saint Vincent and the Grenadines",
+"aliases": [
+"Saint Vincent",
+"St Vincent",
+"St Vincent and the Grenadines",
+"St. Vincent",
+"St. Vincent and the Grenadines",
+"vc",
+"vct"
+],
+"links": 238
+},
+{
+"name": "Saint Lucia",
+"aliases": [
+"Hewanorra",
+"Iyonola",
+"lc",
+"lca",
+"St Lucia",
+"St. Lucia"
+],
+"links": 237
+},
+{
+"name": "Palestine",
+"aliases": [
+"PSE",
+"State of Palestine"
+],
+"links": 227
+},
+{
+"name": "Federated States of Micronesia",
+"aliases": [
+"Fed. Sts. Micronesia",
+"Fed. Sts. of Micronesia",
+"Federated States of Micronesia, FSM",
+"fm",
+"FSM",
+"Micronesia"
+],
+"links": 225
+},
+{
+"name": "Aruba",
+"aliases": [
+"aw",
+"Country of Aruba",
+"Island of Aruba"
+],
+"links": 200
+},
+{
+"name": "Cook Islands",
+"aliases": [
+"ck",
+"Cook Group",
+"Hervey Islands"
+],
+"links": 188
+},
+{
+"name": "Northern Cyprus",
+"aliases": [
+"NCY",
+"North Cyprus",
+"North Cyprus Turkish Republic",
+"Republic of Northern Cyprus",
+"The Turkish Republic of Northern Cyprus",
+"Turkish Cypriot constituent state",
+"Turkish Cypriot state",
+"Turkish Cyprus",
+"Turkish Federative State of North Cyprus",
+"Turkish occupied Cyprus",
+"Turkish Republic of Cyprus",
+"Turkish Republic of North Cyprus"
+],
+"links": 182
+},
+{
+"name": "Niue",
+"aliases": [
+"nu"
+],
+"links": 180
+},
+{
+"name": "Curaçao",
+"aliases": [
+"Country of Curaçao",
+"Curacau",
+"Curazao",
+"Curaçoa",
+"Curaςao",
+"Curocao",
+"Island Territory of Curaçao",
+"ISO 3166-1:CW"
+],
+"links": 167
+},
+{
+"name": "Somaliland",
+"aliases": [
+"Republic of Somaliland"
+],
+"links": 167
+},
+{
+"name": "Russian Empire",
+"aliases": [
+"Empire of Russia",
+"Imperial Russia",
+"Moscovy",
+"Moscovy or Russia",
+"Rossia",
+"Rusia",
+"Russia",
+"Russia or Moscovy",
+"Tsarist Russia"
+],
+"links": 157
+},
+{
+"name": "Sint Maarten",
+"aliases": [
+"NL-SX",
+"Saint Martin",
+"Sint Martin",
+"St Martin",
+"sxm"
+],
+"links": 126
+},
+{
+"name": "Kingdom of the Netherlands",
+"aliases": [
+"Kingdom of Netherlands",
+"Nederlanden",
+"Netherlands",
+"the Netherlands"
+],
+"links": 107
+},
+{
+"name": "Polish–Lithuanian Commonwealth",
+"aliases": [
+"Commonwealth of Poland",
+"First Republic of Poland",
+"Poland",
+"Poland-Lithuania",
+"Poland–Lithuania",
+"Polish-Lithuanian Commonwealth",
+"Republic of Both Nations"
+],
+"links": 105
+},
+{
+"name": "Kingdom of Great Britain",
+"aliases": [
+"GB",
+"Great Britain",
+"UK",
+"UKGB",
+"United Kingdom of Great Britain"
+],
+"links": 90
+},
+{
+"name": "Bosnia",
+"aliases": [],
+"links": 67
+},
+{
+"name": "Kingdom of Romania",
+"aliases": [
+"Kingdom of Rumania",
+"Romanian Kingdom",
+"Rumanian Kingdom"
+],
+"links": 65
+},
+{
+"name": "Kingdom of Denmark",
+"aliases": [
+"Danish Commonwealth",
+"Danish Realm",
+"Danmarkar Ríki",
+"Danmarkip Naalagaaffik",
+"Danmarks Rige",
+"Denmark",
+"Kongeriget Danmark",
+"Kongsríki Danmarkar",
+"Kunngeqarfik Danmarki",
+"Realm of Denmark"
+],
+"links": 56
+}
+]

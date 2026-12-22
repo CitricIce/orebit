@@ -1,0 +1,40 @@
+cart
+milk
+bread
+eggs
+cashier
+checkout
+shelves
+aisle
+fruit
+vegetables
+meat
+cheese
+bags
+receipt
+apples
+bananas
+tomatoes
+potatoes
+onion
+lettuce
+chicken
+beef
+butter
+yogurt
+cereal
+pasta
+rice
+soda
+juice
+coffee
+chips
+cookies
+candy
+ice cream
+frozen food
+soup
+conveyor belt
+scanner
+self checkout
+coupons

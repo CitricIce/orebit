@@ -1,0 +1,1089 @@
+# Broad categories. Most answers come from the smaller categories named in
+# each "include:" line (added one tier lower); the lists here set the obvious
+# answers and fill gaps. Tiers: 1 = almost everyone names it, 5 = deep cut.
+
+=== animals
+title: Animals
+prompt: Name as many animals as you can
+include: african-animals, jungle-animals, forest-animals, farm-animals, pets, sea-creatures, cetaceans, australian-animals, snakes, insects, birds
+--- 1
+Dog | dogs | puppy
+Cat | cats | kitten
+Lion | lions
+Tiger | tigers
+Elephant | elephants
+Horse | horses
+Cow | cows
+Bear | bears
+Monkey | monkeys
+Giraffe | giraffes
+Pig | pigs
+Fish
+--- 2
+Zebra
+Wolf | wolves
+Fox | foxes
+Rabbit | bunny | rabbits
+Mouse | mice
+Snake | snakes
+Shark | sharks
+Whale | whales
+Dolphin | dolphins
+Penguin | penguins
+Kangaroo | kangaroos
+Panda | pandas
+Koala | koalas
+Gorilla | gorillas
+Chimpanzee | chimp | chimps
+Deer
+Sheep
+Goat | goats
+Chicken | chickens | hen
+Duck | ducks
+Eagle | eagles
+Owl | owls
+Frog | frogs
+Turtle | turtles
+Crocodile | crocodiles
+Alligator | alligators
+Hippo | hippopotamus | hippos
+Rhino | rhinoceros | rhinos
+Camel | camels
+Squirrel | squirrels
+Bird | birds
+Bee | bees
+Butterfly | butterflies
+Spider | spiders
+Ant | ants
+Hamster | hamsters
+Parrot | parrots
+Octopus
+Jellyfish
+Leopard | leopards
+Cheetah | cheetahs
+Raccoon | raccoons
+Bat | bats
+Moose
+Lizard | lizards
+Crab | crabs
+Lobster | lobsters
+Seal | seals
+Otter | otters
+Hedgehog | hedgehogs
+Sloth | sloths
+Llama | llamas
+Donkey | donkeys
+Rat | rats
+Skunk | skunks
+Beaver | beavers
+Hyena | hyenas
+Flamingo | flamingos
+Peacock | peacocks
+Swan | swans
+Ostrich | ostriches
+Polar bear | polar bears
+Platypus
+Armadillo
+Porcupine
+Buffalo | bison
+Jaguar | jaguars
+Panther | panthers
+Mole | moles
+Worm | worms
+Snail | snails
+Starfish | sea star
+Seahorse | seahorses
+Walrus
+Lemur | lemurs
+Meerkat | meerkats
+Ferret | ferrets
+Badger | badgers
+Antelope
+Gazelle
+Yak
+Ox | oxen
+Mule
+Pigeon | pigeons
+Crow | crows
+Parakeet
+Goldfish
+Salmon
+Tuna
+Iguana
+Chameleon
+Gecko
+Toad | toads
+Salamander
+Newt
+--- 3
+Axolotl
+Capybara
+Okapi
+Tapir
+Wombat
+Wallaby
+Aardvark
+Anteater
+Narwhal
+Manatee
+Komodo dragon
+Pangolin
+Quokka
+Tarsier
+Ocelot
+Lynx
+Bobcat
+Cougar | puma | mountain lion
+Wolverine
+Mongoose
+Warthog
+Wildebeest | gnu
+Ibex
+Alpaca
+Chinchilla
+Guinea pig
+Gerbil
+Tasmanian devil
+Dingo
+Coyote
+Jackal
+Hummingbird
+Pelican
+Toucan
+Woodpecker
+Vulture
+Hawk
+Falcon
+Kiwi
+Emu
+Stingray
+Eel
+Squid
+Clam
+Mussel
+Shrimp
+Scorpion
+Centipede
+Beetle
+Ladybug | ladybird
+Grasshopper
+Cricket
+Dragonfly
+Mosquito
+Fly
+Caterpillar
+Moth
+Termite
+Wasp
+Hornet
+--- 5
+Fossa
+Saiga
+Dugong
+Numbat
+Kinkajou
+Coati
+Binturong
+
+=== foods
+title: Foods
+prompt: Name as many foods as you can
+include: fruits, vegetables, cheeses, breads, cakes, desserts, soups, sandwiches, meats, seafood, snacks, candy, breakfast-foods, fried-foods, pasta, italian-foods, mexican-foods, chinese-foods, indian-foods, french-foods, spanish-foods, american-foods, rice-noodle-dishes, salads, egg-dishes, cookies, pies-pastries, nuts-seeds, dairy, beans-legumes
+--- 1
+Pizza
+Burger | hamburger | cheeseburger
+Pasta
+Rice
+Bread
+Apple
+Banana
+Chicken
+Cheese
+Sandwich
+Taco | tacos
+Ice cream
+--- 2
+Sushi
+Spaghetti
+Steak
+Salad
+Soup
+Eggs | egg
+Bacon
+Fries | french fries | chips
+Hot dog
+Pancakes
+Waffles
+Cereal
+Toast
+Noodles
+Ramen
+Burrito
+Nachos
+Lasagna
+Cake
+Cookie | cookies
+Chocolate
+Donut | doughnut
+Muffin
+Bagel
+Croissant
+Potato | potatoes
+Carrot | carrots
+Broccoli
+Tomato | tomatoes
+Corn
+Orange
+Grapes | grape
+Strawberry | strawberries
+Watermelon
+Mango
+Pineapple
+Yogurt | yoghurt
+Butter
+Milk
+Fish
+Shrimp
+Salmon
+Popcorn
+Pretzel
+Mac and cheese
+Fried chicken
+Chicken nuggets | nuggets
+Meatballs
+Dumplings
+Curry
+Oatmeal
+Peanut butter
+Pie
+Brownie
+Cupcake
+Quesadilla
+Grilled cheese
+Fried rice
+Pork
+Beef
+Turkey
+Ham
+Sausage
+--- 5
+Haggis
+Poutine
+
+=== brands
+title: Brands
+prompt: Name as many brands as you can
+include: car-brands, tech-companies, clothing-brands, fast-food, stores-shops, soft-drinks, apps-websites
+--- 1
+Nike
+Apple
+Coca-Cola | coke | coca cola
+McDonald's | mcdonalds
+Adidas
+Samsung
+Google
+Amazon
+Pepsi
+Disney
+Toyota
+Starbucks
+--- 2
+Microsoft
+Sony
+Nintendo
+Gucci
+Louis Vuitton | lv
+Chanel
+Prada
+Ford
+Tesla
+BMW
+Mercedes-Benz | mercedes
+Honda
+Puma
+Under Armour
+Lululemon
+Zara
+H&M | h and m
+Gap
+Levi's | levis
+Converse
+Vans
+Reebok
+New Balance
+Walmart
+Target
+Costco
+IKEA
+Netflix
+YouTube
+Instagram
+TikTok
+Facebook
+Snapchat
+Spotify
+Burger King
+Wendy's
+KFC
+Subway
+Taco Bell
+Chick-fil-A
+Domino's
+Pizza Hut
+Dunkin'
+Red Bull
+Gatorade
+Lego
+Barbie
+Hot Wheels
+Kellogg's
+Heinz
+Oreo
+Doritos
+Lay's
+Pringles
+Hershey's
+Kit Kat
+M&M's
+Skittles
+Colgate
+Crest
+Dove
+Gillette
+Nestlé | nestle
+Kraft
+Rolex
+Ray-Ban
+Canon
+Nikon
+Intel
+Dell
+HP
+Lenovo
+LG
+Xbox
+PlayStation
+Uber
+Airbnb
+Visa
+Mastercard
+--- 5
+Hermès | hermes
+Patagonia
+Supreme
+
+=== celebrities
+title: Celebrities
+prompt: Name as many celebrities as you can
+include: actors, actresses, singers, athletes
+--- 1
+Taylor Swift
+Beyoncé | beyonce
+Tom Cruise
+Kim Kardashian
+Dwayne Johnson | the rock
+Justin Bieber
+Leonardo DiCaprio
+Oprah Winfrey | oprah
+Drake
+Rihanna
+Will Smith
+Ariana Grande
+--- 2
+Brad Pitt
+Jennifer Aniston
+Angelina Jolie
+Johnny Depp
+Tom Hanks
+Kanye West | ye
+Lady Gaga
+Selena Gomez
+Zendaya
+Kylie Jenner
+Kendall Jenner
+Khloé Kardashian | khloe kardashian
+Elon Musk
+Mark Zuckerberg
+Bill Gates
+Jeff Bezos
+Cristiano Ronaldo | ronaldo
+Lionel Messi | messi
+LeBron James | lebron
+Michael Jordan
+Serena Williams
+Ed Sheeran
+Billie Eilish
+Bad Bunny
+Harry Styles
+Miley Cyrus
+Katy Perry
+Bruno Mars
+Eminem
+Snoop Dogg
+Jennifer Lopez | j lo | jlo
+Shakira
+Adele
+Post Malone
+Travis Scott
+Doja Cat
+Olivia Rodrigo
+Sabrina Carpenter
+Timothée Chalamet | timothee chalamet
+Tom Holland
+Ryan Reynolds
+Scarlett Johansson
+Margot Robbie
+Keanu Reeves
+Robert Downey Jr. | rdj
+Chris Hemsworth
+Morgan Freeman
+Denzel Washington
+Kevin Hart
+Jim Carrey
+Adam Sandler
+Jack Black
+Jennifer Lawrence
+Emma Watson
+Daniel Radcliffe
+Meryl Streep
+Nicki Minaj
+Cardi B
+MrBeast | mr beast
+Ellen DeGeneres | ellen
+Jimmy Fallon
+Gordon Ramsay
+Martha Stewart
+David Beckham
+Tom Brady
+Paris Hilton
+Barack Obama | obama
+Donald Trump | trump
+Michael Jackson
+Elvis Presley | elvis
+Marilyn Monroe
+Pedro Pascal
+Sydney Sweeney
+--- 5
+Jeremy Allen White
+
+=== cities
+title: Cities
+prompt: Name as many cities as you can, anywhere in the world
+include: us-cities, european-cities, asian-cities, world-capitals, us-state-capitals
+--- 1
+New York | new york city | nyc
+London
+Paris
+Tokyo
+Los Angeles | la
+Chicago
+Rome
+Miami
+Dubai
+Toronto
+Sydney
+Beijing
+--- 2
+Madrid
+Barcelona
+Berlin
+Moscow
+Mumbai
+Delhi | new delhi
+Shanghai
+Hong Kong
+Singapore
+Seoul
+Bangkok
+Istanbul
+Cairo
+Rio de Janeiro | rio
+Mexico City
+Buenos Aires
+São Paulo | sao paulo
+Lima
+Bogotá | bogota
+Vancouver
+Montreal
+Melbourne
+Venice
+Florence
+Milan
+Amsterdam
+Brussels
+Vienna
+Prague
+Budapest
+Athens
+Lisbon
+Dublin
+Edinburgh
+Manchester
+Liverpool
+Stockholm
+Oslo
+Copenhagen
+Helsinki
+Warsaw
+Kyoto
+Osaka
+Las Vegas
+San Francisco
+Seattle
+Boston
+Washington, D.C. | washington dc | dc
+Houston
+Dallas
+Atlanta
+Philadelphia
+Orlando
+New Orleans
+Nashville
+Denver
+Phoenix
+San Diego
+Austin
+Detroit
+Cape Town
+Johannesburg
+Nairobi
+Lagos
+Marrakech
+Jerusalem
+Tel Aviv
+Doha
+Riyadh
+Mecca
+Karachi
+Manila
+Jakarta
+Kuala Lumpur
+Hanoi
+Auckland
+--- 5
+Ulaanbaatar
+Reykjavik
+
+=== countries
+title: Countries
+prompt: Name as many countries as you can
+include: asian-countries, european-countries, african-countries, americas-countries
+--- 1
+United States | usa | us | america | united states of america
+Canada
+Mexico
+Brazil
+China
+Japan
+India
+France
+Germany
+Italy
+Spain
+United Kingdom | uk | britain | great britain | england
+--- 2
+Australia
+Russia
+Egypt
+South Africa
+Argentina
+South Korea | korea
+North Korea
+Nigeria
+Kenya
+Ireland
+Portugal
+Greece
+Turkey | türkiye
+Sweden
+Norway
+Finland
+Denmark
+Netherlands | holland
+Belgium
+Switzerland
+Austria
+Poland
+Ukraine
+Israel
+Saudi Arabia
+Iran
+Iraq
+Pakistan
+Afghanistan
+Vietnam
+Thailand
+Philippines
+Indonesia
+Malaysia
+Singapore
+New Zealand
+Peru
+Chile
+Colombia
+Venezuela
+Cuba
+Jamaica
+Morocco
+Ethiopia
+Ghana
+Bangladesh
+Nepal
+Mongolia
+--- 3
+Fiji
+Papua New Guinea
+Samoa
+Tonga
+Vanuatu
+Solomon Islands
+Kiribati
+Tuvalu
+Nauru
+Palau
+Marshall Islands
+Micronesia
+--- 5
+Bhutan
+
+=== movies
+title: Movies
+prompt: Name as many movies as you can
+include: disney-pixar-movies, animated-movies, christmas-movies
+--- 1
+Titanic
+Star Wars
+Harry Potter
+Frozen
+The Lion King | lion king
+Avatar
+Jurassic Park
+Toy Story
+Spider-Man | spiderman
+Avengers | the avengers
+Shrek
+Finding Nemo
+--- 2
+The Godfather | godfather
+Jaws
+E.T. | et
+Back to the Future
+The Dark Knight
+Batman
+Superman
+Iron Man
+Black Panther
+Barbie
+Oppenheimer
+Inception
+Interstellar
+The Matrix | matrix
+Forrest Gump
+Home Alone
+Rocky
+Top Gun
+Mission: Impossible | mission impossible
+Fast & Furious | fast and furious
+James Bond
+Indiana Jones
+Pirates of the Caribbean
+The Lord of the Rings | lord of the rings | lotr
+The Hobbit
+Hunger Games | the hunger games
+Twilight
+Grease
+Mean Girls
+The Wizard of Oz | wizard of oz
+Ghostbusters
+Gladiator
+Up
+Coco
+Moana
+Encanto
+Inside Out
+Cars
+Minions
+Despicable Me
+Kung Fu Panda
+Madagascar
+Ice Age
+Aladdin
+Cinderella
+Beauty and the Beast
+The Little Mermaid
+Mulan
+Zootopia
+Wicked
+Dune
+Joker
+Deadpool
+Transformers
+Godzilla
+King Kong
+Psycho
+The Shining
+It
+Scream
+Halloween
+Elf
+The Grinch | grinch
+Pulp Fiction
+Fight Club
+Goodfellas
+Casablanca
+Star Trek
+Ratatouille
+WALL-E | wall e
+Monsters, Inc. | monsters inc
+The Incredibles | incredibles
+--- 5
+Paddington 2
+
+=== songs
+title: Songs
+prompt: Name as many songs as you can
+include: christmas-songs
+--- 1
+Happy Birthday
+Bohemian Rhapsody
+Shape of You
+Thriller
+Billie Jean
+Baby
+Let It Go
+Blinding Lights
+Hey Jude
+Imagine
+Shake It Off
+Old Town Road
+--- 2
+Despacito
+Uptown Funk
+Rolling in the Deep
+Someone Like You
+Hello
+Bad Guy
+Love Story
+Anti-Hero
+Cruel Summer
+Blank Space
+Single Ladies
+Halo
+Crazy in Love
+Umbrella
+Diamonds
+Firework
+Roar
+Toxic
+...Baby One More Time | baby one more time
+Smells Like Teen Spirit
+Sweet Child o' Mine | sweet child of mine
+Stairway to Heaven
+Hotel California
+Don't Stop Believin' | dont stop believing
+Livin' on a Prayer | living on a prayer
+We Will Rock You
+We Are the Champions
+Another One Bites the Dust
+Africa
+Wonderwall
+Yesterday
+Let It Be
+Yellow Submarine
+Purple Rain
+Like a Prayer
+Respect
+Dancing Queen
+Mamma Mia
+Gangnam Style
+Call Me Maybe
+Party in the U.S.A. | party in the usa
+Sicko Mode
+God's Plan
+Hotline Bling
+Starboy
+Levitating
+Flowers
+Espresso
+Drivers License
+Watermelon Sugar
+As It Was
+Perfect
+Thinking Out Loud
+Stay
+Peaches
+Senorita | señorita
+Sunflower
+Circles
+Lose Yourself
+Hips Don't Lie
+Waka Waka
+Macarena
+YMCA | y.m.c.a.
+Don't Stop Me Now
+Shallow
+Happy
+Can't Stop the Feeling!
+All of Me
+Somebody That I Used to Know
+Rolling Stone
+Johnny B. Goode
+Hound Dog
+Jailhouse Rock
+I Will Always Love You
+My Heart Will Go On
+Never Gonna Give You Up
+Take On Me
+Sweet Caroline
+Mr. Brightside | mr brightside
+Seven Nation Army
+Believer
+Radioactive
+Counting Stars
+Viva la Vida
+Yellow
+Fix You
+--- 5
+Bohemian Like You
+
+=== mammals
+title: Mammals
+prompt: Name as many mammals as you can
+include: cetaceans
+--- 1
+Dog
+Cat
+Human | humans | people
+Horse
+Cow
+Lion
+Elephant
+Monkey
+Whale
+Bear
+Pig
+Dolphin
+--- 2
+Tiger
+Giraffe
+Zebra
+Wolf
+Fox
+Rabbit
+Mouse
+Rat
+Squirrel
+Deer
+Sheep
+Goat
+Kangaroo
+Koala
+Panda
+Gorilla
+Chimpanzee | chimp
+Orangutan
+Bat
+Hippo | hippopotamus
+Rhino | rhinoceros
+Camel
+Leopard
+Cheetah
+Jaguar
+Hyena
+Seal
+Sea lion
+Walrus
+Otter
+Beaver
+Raccoon
+Skunk
+Hedgehog
+Porcupine
+Sloth
+Armadillo
+Anteater
+Platypus
+Llama
+Alpaca
+Donkey
+Moose
+Elk
+Bison | buffalo
+Hamster
+Guinea pig
+Gerbil
+Ferret
+Mole
+Badger
+Opossum | possum
+Lemur
+Meerkat
+Polar bear
+Manatee
+Narwhal
+Mongoose
+Antelope
+Gazelle
+Yak
+Ox
+Coyote
+Lynx
+Bobcat
+Cougar | puma | mountain lion
+Wolverine
+Chipmunk
+Capybara
+Chinchilla
+Wombat
+Tasmanian devil
+Wallaby
+Okapi
+Tapir
+Warthog
+Aardvark
+Pangolin
+Dugong
+Shrew
+Vole
+Weasel
+Mink
+Marten
+Ibex
+Reindeer | caribou
+
+=== new-years-things
+title: New Year's things
+prompt: Name as many things to do with New Year's as you can
+starcore: Auld Lang Syne
+--- 1
+Fireworks | firework
+Countdown | new years countdown
+Champagne
+Party | new years party
+Midnight
+Ball drop | ball dropping | times square ball drop
+Resolutions | resolution | new years resolution
+Kiss | midnight kiss
+Confetti
+Celebration
+--- 2
+Times Square
+Clock
+Calendar
+New Year's Eve | nye | new years eve
+New Year's Day | new years day
+Party hats | party hat
+Noisemakers | noisemaker | noise maker
+Party poppers | party popper
+Sparklers | sparkler
+Toast | toasting | cheers
+Glasses | champagne glasses | glass
+Balloons | balloon
+Streamers
+Decorations
+Friends
+Family
+Dancing
+Music
+Countdown clock
+Happy New Year
+Hangover
+Gym | gym membership
+Diet
+Goals
+Fresh start
+2027
+Snacks
+Food
+Drinks
+Wine
+Cocktails
+Sparkling cider
+Late night
+Staying up
+Tiaras | tiara
+Glitter
+Gold
+Silver
+Black tie
+Dress | dresses
+Suit
+Fireplace
+Bonfire
+Lanterns
+Lunar New Year | chinese new year
+Red envelope | red envelopes
+Dragon dance
+Lion dance
+Parade
+Rose Parade
+Black-eyed peas
+Grapes | 12 grapes
+Lentils
+Cake
+Pizza
+Hugs | hug
+Selfies
+Photos
+New calendar
+Planner
+Journal
+Winter
+Snow
+Cold
+Coats
+Holiday
+Day off
+Football | college football
+Bowl games
+TV special
+New Year's Rockin' Eve | rockin eve
+Dick Clark
+Ryan Seacrest
+--- 3
+Auld Lang Syne
+Hogmanay
+Polar bear plunge | polar plunge | polar bear swim
+First footing
+Pots and pans | banging pots
+Kiss at midnight
+Time zones
+Sydney fireworks
+London fireworks
+Big Ben
+Dry January
+Detox
+Reflection
+Year in review
+Wishes
+Fortune cookies
+Mochi
+Kagami mochi
+Osechi
+Toshikoshi soba
+Bell ringing
+Joya no Kane
+Hoppin' John
+Collard greens
+Pork and sauerkraut
+King cake
+Vasilopita
+Oliebollen
+Lead pouring
+Bleigiessen
+Underwear | red underwear | yellow underwear
+Suitcase walk
+Burning effigies
+Año Viejo
+Diwali @5
+Rosh Hashanah
+Nowruz
+Songkran
+Kwanzaa
+Epiphany
+Twelfth Night
+Feast of the Circumcision @5
+--- 5
+Janus
+Father Time
+Baby New Year

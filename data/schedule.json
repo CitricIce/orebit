@@ -1,14 +1,11 @@
 {
- "_comment": "Pin categories to specific dates. \"hold\" lists categories kept out of rotation. \"extra_medium_ok\" lists dates allowed two mediums (by request). A pinned category is held back for its date and never used on another day. A date can list 1 to 5 categories; the rest are filled automatically.",
+ "_comment": "Pin categories to specific dates. \"hold\" lists categories kept out of rotation. \"extra_medium_ok\" lists dates allowed two mediums (by request). A pinned category is held back for its date and never used on another day. A date can list 1 to 5 categories; the rest are filled automatically. \"reuse_after_days\": how long before a category may come back (when planning with --until).",
  "days": {
-  "2026-11-28": [
-   "indian-foods"
-  ],
-  "2026-12-07": [
-   "oceans-seas"
-  ],
   "2026-12-24": [
    "christmas-things"
+  ],
+  "2027-01-01": [
+   "new-years-things"
   ],
   "2027-10-31": [
    "halloween-things"
@@ -16,9 +13,12 @@
  },
  "hold": [
   "beans-legumes",
-  "fast-things"
+  "fast-things",
+  "christmas-movies",
+  "christmas-songs"
  ],
  "extra_medium_ok": [
   "2026-12-19"
- ]
+ ],
+ "reuse_after_days": 35
 }

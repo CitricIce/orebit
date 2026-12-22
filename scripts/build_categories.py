@@ -14,6 +14,7 @@ Needs:     pip install wordfreq
 
 from __future__ import annotations
 
+import copy
 import json
 import math
 import os
@@ -417,7 +418,7 @@ def merge_head_word_twins(rows: list[dict], title: str) -> list[dict]:
     return out
 
 
-def build_category(raw: dict) -> dict:
+def build_category(raw: dict, quiet: bool = False) -> dict:
     cid = raw["id"]
     if not re.fullmatch(r"[a-z0-9-]+", cid):
         sys.exit(f"Bad category id: {cid!r}")
@@ -444,7 +445,7 @@ def build_category(raw: dict) -> dict:
     for row in rows:
         for n in [row["name"]] + row["aliases"]:
             k = strip_plural(normalize(n))
-            if k in owner and owner[k] != row["name"]:
+            if k in owner and owner[k] != row["name"] and not quiet:
                 print(f"  warning: {cid}: '{n}' matches both '{owner[k]}' and '{row['name']}'")
             owner.setdefault(k, row["name"])
 
@@ -457,7 +458,7 @@ def build_category(raw: dict) -> dict:
         if dropped and os.environ.get("SHOW_DROPPED"):
             print(f"  {cid}: dropped {len(dropped)}: {', '.join(dropped)}")
     rows = merge_head_word_twins(rows, raw["meta"]["title"])
-    if added:
+    if added and not quiet:
         print(f"  {cid}: +{added} answers from Wikidata")
     add_head_noun_aliases(rows)
 
@@ -583,10 +584,36 @@ def main() -> None:
     # Helpers use these to check one category without touching the real build.
     only = set(sys.argv[sys.argv.index("--only") + 1].split(",")) if "--only" in sys.argv else None
     out_file = Path(sys.argv[sys.argv.index("--out") + 1]) if "--out" in sys.argv else OUT_FILE
+    all_raws = raws
     if only:
         raws = [r for r in raws if r["id"] in only]
 
-    cats = [build_category(r) for r in sorted(raws, key=lambda r: r["id"])]
+    # Categories with an "include:" header pull in the answers of other
+    # categories (Animals = every animal category). Build those sources first,
+    # then add their answers one tier lower, so a Stone fruit is Iron in Foods.
+    by_id = {r["id"]: r for r in all_raws}
+    def includes(r: dict) -> list[str]:
+        return [x.strip() for x in r["meta"].get("include", "").split(",") if x.strip()]
+    for r in all_raws:
+        for src in includes(r):
+            if src not in by_id:
+                sys.exit(f"{r['id']}: include names an unknown category: {src}")
+            if includes(by_id[src]):
+                sys.exit(f"{r['id']}: can't include {src}, which has its own include")
+    needed = {src for r in raws for src in includes(r)}
+    built: dict[str, dict] = {}
+    for src in sorted(needed):
+        built[src] = build_category(copy.deepcopy(by_id[src]), quiet=True)
+    for r in raws:
+        for src in includes(r):
+            for a in built[src]["answers"]:
+                r["rows"].append({
+                    "name": a["name"],
+                    "aliases": list(a["aliases"]),
+                    "override": 4 if a["tier"] == STARCORE_TIER else min(a["tier"] + 1, 5),
+                })
+
+    cats = [build_category(r, quiet=bool(includes(r))) for r in sorted(raws, key=lambda r: r["id"])]
     check_easy_enough(cats)
     out_file.parent.mkdir(parents=True, exist_ok=True)
     out_file.write_text(

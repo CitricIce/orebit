@@ -405,10 +405,10 @@
       "christmas-songs"
     ],
     "materials 2": [
-      "wooden-things",
-      "trees",
-      "tools",
-      "furniture"
+      "metal-things",
+      "glass-things",
+      "paper-things",
+      "wooden-things"
     ],
     "tall and fast": [
       "tall-things",
@@ -431,6 +431,191 @@
     "greetings": [
       "ways-to-say-hello",
       "languages"
+    ],
+    "all animals": [
+      "animals",
+      "mammals",
+      "zoo-things",
+      "farm-things",
+      "things-with-tails",
+      "african-animals",
+      "jungle-animals",
+      "forest-animals",
+      "farm-animals",
+      "pets",
+      "sea-creatures",
+      "cetaceans",
+      "australian-animals",
+      "insects",
+      "birds",
+      "baby-animals",
+      "dog-breeds",
+      "cat-breeds"
+    ],
+    "all foods": [
+      "foods",
+      "sweet-things",
+      "supermarket-things",
+      "freezer-things",
+      "kitchen-things",
+      "fruits",
+      "vegetables",
+      "desserts",
+      "snacks",
+      "candy",
+      "fridge-items",
+      "breakfast-foods"
+    ],
+    "all brands": [
+      "brands",
+      "car-brands",
+      "tech-companies",
+      "clothing-brands",
+      "fast-food",
+      "stores-shops",
+      "soft-drinks",
+      "apps-websites"
+    ],
+    "all people": [
+      "celebrities",
+      "actors",
+      "actresses",
+      "singers",
+      "athletes",
+      "historical-figures",
+      "bands"
+    ],
+    "all places": [
+      "cities",
+      "countries",
+      "us-cities",
+      "european-cities",
+      "asian-cities",
+      "world-capitals",
+      "us-state-capitals",
+      "asian-countries",
+      "european-countries",
+      "african-countries",
+      "americas-countries",
+      "us-states",
+      "landmarks"
+    ],
+    "screen and songs": [
+      "movies",
+      "songs",
+      "movie-franchises",
+      "disney-pixar-movies",
+      "animated-movies",
+      "christmas-movies",
+      "christmas-songs",
+      "tv-shows",
+      "singers",
+      "music-genres"
+    ],
+    "new year": [
+      "new-years-things",
+      "holidays",
+      "winter-things",
+      "birthday-party"
+    ],
+    "colors 2": [
+      "things-white",
+      "things-blue",
+      "things-orange",
+      "things-red",
+      "things-green",
+      "things-yellow",
+      "colors"
+    ],
+    "shapes 2": [
+      "square-things",
+      "round-things",
+      "shapes"
+    ],
+    "sizes": [
+      "heavy-things",
+      "small-things",
+      "tall-things",
+      "fast-things"
+    ],
+    "feel": [
+      "sticky-things",
+      "soft-things",
+      "sharp-things",
+      "sweet-things",
+      "things-that-melt"
+    ],
+    "wings": [
+      "things-with-wings",
+      "things-that-fly",
+      "birds",
+      "insects",
+      "sky-things"
+    ],
+    "space 2": [
+      "space-things",
+      "sky-things",
+      "solar-system",
+      "constellations"
+    ],
+    "ocean 2": [
+      "ocean-things",
+      "sea-creatures",
+      "beach-things",
+      "cetaceans",
+      "oceans-seas"
+    ],
+    "rooms 2": [
+      "kitchen-things",
+      "kitchen-tools",
+      "appliances",
+      "fridge-items",
+      "freezer-things",
+      "plug-in-things"
+    ],
+    "work school": [
+      "office-things",
+      "office-supplies",
+      "classroom-things",
+      "backpack-things",
+      "school-subjects",
+      "paper-things"
+    ],
+    "sport 2": [
+      "gym-things",
+      "exercises",
+      "sports-equipment",
+      "sports",
+      "bouncy-things",
+      "throwable-things"
+    ],
+    "tools 2": [
+      "toolbox-things",
+      "tools",
+      "metal-things",
+      "metals"
+    ],
+    "motion": [
+      "spinning-things",
+      "bouncy-things",
+      "things-with-wheels"
+    ],
+    "electric": [
+      "plug-in-things",
+      "things-with-screens",
+      "appliances",
+      "tech-companies"
+    ],
+    "rhymes 2": [
+      "rhymes-go",
+      "rhymes-bee",
+      "rhymes-cat",
+      "rhymes-day"
+    ],
+    "shopping": [
+      "supermarket-things",
+      "stores-shops",
+      "brands"
     ]
   }
 }

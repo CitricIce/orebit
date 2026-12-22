@@ -14,7 +14,13 @@ Every category must pass one test: could most people name about 5 answers in
 45 seconds? If not, don't add it. Rate each one in `data/difficulty.json`:
 easy only if nearly anyone can name 10 or more, otherwise medium. Any argument
 for medium means medium. Each day has at most 1 medium. Full rules in
-`data/categories/README.md`.
+`data/categories/README.md`. Categories may come back once they haven't been
+played for `reuse_after_days` (35, in `data/schedule.json`); plan with
+`npm run plan:calendar -- --until <date>`, which uses new categories first and
+spreads them over the month. Keep categories broad, never very specific.
+A category can pull in other categories' answers with an `include:` line
+(Animals includes every animal category). New categories: give helpers
+`data/categories/NEW_CATEGORY_BRIEF.md`.
 
 Build answer lists this way:
 combine several sources and clean them, rate rarity by how often a name

@@ -20,7 +20,14 @@ Mixing rules for each new day:
 Categories listed under "hold" in data/schedule.json are never scheduled.
 Hand-picked days in data/schedule.json are honored when that date is first
 planned, and the categories pinned there are never used on any other day.
-A pin can list fewer than five categories; the rest are filled as usual. Run with:  npm run plan:calendar
+A pin can list fewer than five categories; the rest are filled as usual.
+
+Once new categories run out, categories can come back: with --until DATE,
+any category not played in the last "reuse_after_days" days (in
+data/schedule.json) may be picked again, the longest-unplayed first. New
+categories always go first. Run with:  npm run plan:calendar
+To plan through a date, reusing old categories as needed:
+  npm run plan:calendar -- --until 2027-01-31
 To throw away scheduled days from a date on and plan them again (only for
 days nobody has played yet):  npm run plan:calendar -- --rebuild-from 2026-12-01
 """
@@ -80,10 +87,19 @@ def main() -> None:
         cut = date.fromisoformat(sys.argv[sys.argv.index("--rebuild-from") + 1])
         del days[max(0, (cut - start).days):]
     used = {cid for day in days for cid in day}
+    until = date.fromisoformat(sys.argv[sys.argv.index("--until") + 1]) if "--until" in sys.argv else None
+    # Day each category was last played, for reuse.
+    last_used: dict[str, date] = {}
+    for i, day in enumerate(days):
+        for cid in day:
+            last_used[cid] = start + timedelta(days=i)
     schedule = json.loads(PINS.read_text(encoding="utf-8")) if PINS.exists() else {}
     pins = schedule.get("days", {})
     # Categories taken out of rotation for now (still in the game data).
     on_hold = set(schedule.get("hold", []))
+    reuse_gap = timedelta(days=int(schedule.get("reuse_after_days", 0))) if until else None
+    # Holiday categories only ever come back on their pinned dates.
+    pinned_ever = {cid for ids in pins.values() for cid in ids}
 
     groups: dict[str, set[str]] = defaultdict(set)
     for name, ids in json.loads(OVERLAPS.read_text(encoding="utf-8"))["groups"].items():
@@ -124,6 +140,23 @@ def main() -> None:
         queues[key].remove(cid)
         return cid
 
+    def take_reused(level: str, counts: dict[str, int], limit: int, taken: set[str], day: date, picks: list[str]) -> str | None:
+        """An old category not played for at least reuse_gap, longest-unplayed first."""
+        if reuse_gap is None:
+            return None
+        options = [
+            cid for cid, last in last_used.items()
+            if levels.get(cid) == level and cid in info and cid not in held and cid not in on_hold and cid not in picks
+            and cid not in pinned_ever
+            and last <= day - reuse_gap and counts.get(info[cid]["family"], 0) < limit and not (groups[cid] & taken)
+        ]
+        if not options:
+            return None
+        oldest = min(last_used[c] for c in options)
+        # Pick randomly among those last played within a few days of the oldest.
+        pool = [c for c in options if last_used[c] <= oldest + timedelta(days=3)]
+        return rng.choice(sorted(pool))
+
     def remove(cid: str) -> None:
         for q in queues.values():
             if cid in q:
@@ -133,6 +166,8 @@ def main() -> None:
     added = 0
     while True:
         day_date = start + timedelta(days=len(days))
+        if until and day_date > until:
+            break
         pinned = pins.get(day_date.isoformat())
         if pinned:
             pinned = [cid for cid in pinned if cid in info and cid not in used]
@@ -143,10 +178,29 @@ def main() -> None:
         for cid in picks:
             counts[info[cid]["family"]] += 1
 
+        def new_quota(level: str) -> int:
+            """With --until, spread the remaining new categories evenly over the days left."""
+            if not until:
+                return ROUNDS_PER_DAY
+            left = sum(len(q) for k, q in queues.items() if k[0] == level)
+            days_left = (until - day_date).days + 1
+            return -(-left // max(1, days_left))
+
         def fill(level: str, upto: int) -> None:
+            quota = new_quota(level)
+            fresh = 0
             while sum(1 for c in picks if levels[c] == level) < upto and len(picks) < ROUNDS_PER_DAY:
                 taken = set().union(*(groups[c] for c in picks)) if picks else set()
-                cid = take(level, counts, 1, taken) or take(level, counts, MAX_PER_FAMILY, taken)
+                cid = None
+                if fresh < quota:
+                    cid = take(level, counts, 1, taken) or take(level, counts, MAX_PER_FAMILY, taken)
+                    if cid:
+                        fresh += 1
+                cid = (
+                    cid
+                    or take_reused(level, counts, 1, taken, day_date, picks)
+                    or take_reused(level, counts, MAX_PER_FAMILY, taken, day_date, picks)
+                )
                 if not cid:
                     return
                 picks.append(cid)
@@ -165,6 +219,8 @@ def main() -> None:
         picks.sort(key=lambda cid: levels[cid] != "easy")
         days.append(picks)
         used.update(picks)
+        for cid in picks:
+            last_used[cid] = day_date
         added += 1
 
     CALENDAR.write_text(json.dumps(calendar, indent=1) + "\n", encoding="utf-8")

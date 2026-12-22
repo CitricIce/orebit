@@ -197,6 +197,12 @@ SOURCES: dict[str, list[tuple[str, int]]] = {
         " wdt:P105 ?rank . VALUES ?rank { wd:Q7432 wd:Q34740 wd:Q35409 wd:Q36602 }",
         30,
     )],
+    # Broad January categories (they also include smaller categories' answers).
+    "movies": [(inst("Q11424"), 30)],
+    "songs": [(inst("Q7366"), 15), (inst("Q134556"), 15)],
+    "cities": [(inst("Q1549591"), 25)],
+    "mammals": [(taxa("Q7377"), 25)],
+    "countries": [(inst("Q3624078"), 30), (inst("Q6256"), 60)],
     "christmas-movies": [("?item wdt:P136 wd:Q28026639 .", 3)],
     "christmas-songs": [("?item wdt:P136 wd:Q1443316 ; wdt:P31/wdt:P279* wd:Q7366 .", 3)],
 }
