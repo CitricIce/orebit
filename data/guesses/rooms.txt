@@ -78,3 +78,7 @@ carport
 veranda
 terrace
 lanai
+rec room
+recreation room => Game room
+bar
+home bar => Tea room

@@ -109,3 +109,7 @@ Root cellar | cold cellar | cold room | cold storage | ice house | icehouse | sp
 Trophy room | gun room | gunroom | armoury | armory | map room | globe room | archive room | records room | curiosity room | cabinet of curiosities | museum room | collection room | display room | showroom | memorabilia room
 Still room | stillroom | china pantry | china room | silver room | silver pantry | flower room | flower arranging room | pastry room | plate room | brew house | brewhouse | home brewery
 Minstrels' gallery | minstrels gallery | minstrel gallery | great room | long room | breakfast parlour | breakfast parlor | gun cupboard | gun safe
+--- 2
+Game room | rec room | recreation room
+--- 2
+Tea room | bar
